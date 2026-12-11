@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+ENV/
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Generated outputs & local DB
+backend/outputs/*.png
+backend/outputs/*.jpg
+backend/outputs/*.webp
+backend/outputs/uploads/
+backend/data/*.db
+backend/data/*.sqlite*
+
+# Evaluation results
+evaluation/results/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+.env

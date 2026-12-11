@@ -1,0 +1,38 @@
+[
+  {
+    "id": "mars_conservatory",
+    "category": "Sci-Fi / Lighting",
+    "prompt": "an astronaut tending glowing bioluminescent orchids inside a glass conservatory on Mars, golden hour sunlight streaming through dust motes, cinematic photography",
+    "negative_prompt": "blurry, lowres, worst quality, watermark, text, deformed"
+  },
+  {
+    "id": "kyoto_rain",
+    "category": "Photorealism / Urban",
+    "prompt": "a quiet traditional wooden alley in Kyoto at twilight after rain, warm paper lanterns reflecting on wet cobblestones, 35mm DSLR photograph",
+    "negative_prompt": "cartoon, anime, blurry, lowres, watermark, text"
+  },
+  {
+    "id": "floating_library",
+    "category": "Fantasy / Illustration",
+    "prompt": "an ancient floating library island suspended above clouds with waterfalls cascading into the sky, tiny wooden airships docking, detailed concept art",
+    "negative_prompt": "blurry, lowres, ugly, watermark, signature, text"
+  },
+  {
+    "id": "alpine_cabin",
+    "category": "Landscape / Fine Art",
+    "prompt": "a cozy timber cabin beside a crystal mountain lake at sunrise, gentle mist rising from the water, autumn pine forest, classic oil painting",
+    "negative_prompt": "photo, grainy, blurry, lowres, watermark, text"
+  },
+  {
+    "id": "mechanical_owl",
+    "category": "Product / 3D Detail",
+    "prompt": "an intricate clockwork brass and sapphire mechanical owl perched on antique leather books, dramatic studio rim lighting, macro 3D render",
+    "negative_prompt": "blurry, low poly, flat lighting, watermark, text"
+  },
+  {
+    "id": "botanical_tea",
+    "category": "Watercolor / Still Life",
+    "prompt": "a ceramic teapot surrounded by chamomile blossoms and lemon slices on a sunlit linen table, delicate watercolor illustration on textured cotton paper",
+    "negative_prompt": "3d render, heavy black outlines, blurry, watermark, text"
+  }
+]
